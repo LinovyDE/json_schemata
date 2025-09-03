@@ -14,18 +14,8 @@
       "description": "A short excerpt or summary of the blog post"
     },
     "category": {
-      "description": "The category ID of the blog post",
-      "oneOf": [
-        { "const": 1,  "title": "Allgemein" },
-        { "const": 2,  "title": "App Development" },
-        { "const": 3,  "title": "code technology" },
-        { "const": 4,  "title": "Cross-Plattform" },
-        { "const": 5,  "title": "Developer-Tools" },
-        { "const": 6,  "title": "python" },
-        { "const": 7,  "title": "uncategorized" },
-        { "const": 8,  "title": "web development" },
-        { "const": 30, "title": "Kuenstliche intelligenz" }
-      ]
+      "type": "number",
+      "description": "The category ID of the blog post. Mapping: 1=Allgemein, 2=App Development, 3=code technology, 4=Cross-Plattform, 5=Developer-Tools, 6=python, 7=uncategorized, 8=web development, 30=Kuenstliche Intelligenz"
     }
   },
   "additionalProperties": false,
